@@ -1,5 +1,7 @@
 # Estúdio de Conteúdo
 
+> **Aplicação online:** [https://mvneves-dev.github.io/criador-de-conteudo-com-i-a/](https://mvneves-dev.github.io/criador-de-conteudo-com-i-a/)
+
 Organize pautas e produza carrosséis revisáveis, com edição visual e exportação de slides prontos para publicação manual.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
